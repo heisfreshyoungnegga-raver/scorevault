@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Cx0BB4qO.js";var t=e(),n=()=>(0,t.jsx)(`div`,{className:`mx-auto max-w-md px-4 py-12 text-center text-sm text-muted-foreground`,children:`Page not found.`});export{n as notFoundComponent};

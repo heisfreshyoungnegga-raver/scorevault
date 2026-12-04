@@ -1,0 +1,13 @@
+{
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/api/public/football/matches/:path*",
+      "destination": "https://scorevault-api.vercel.app/api/public/football/matches/:path*"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://sevenupbackend-v59c.onrender.com/api/:path*"
+    }
+  ]
+}
