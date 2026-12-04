@@ -1,13 +1,1 @@
-{
-  "outputDirectory": "dist",
-  "rewrites": [
-    {
-      "source": "/api/public/football/matches/:path*",
-      "destination": "https://scorevault-api.vercel.app/api/public/football/matches/:path*"
-    },
-    {
-      "source": "/api/:path*",
-      "destination": "https://sevenupbackend-v59c.onrender.com/api/:path*"
-    }
-  ]
-}
+{"outputDirectory":"dist","rewrites":[{"destination":"https://scorevault-api.vercel.app/api/public/admin-matches/:path*","source":"/api/public/admin-matches/:path*"},{"destination":"https://scorevault-api.vercel.app/api/public/football/matches/:path*","source":"/api/public/football/matches/:path*"},{"destination":"https://sevenupbackend-v59c.onrender.com/api/:path*","source":"/api/:path*"}]}
