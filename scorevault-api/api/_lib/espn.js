@@ -128,6 +128,7 @@ function mapEvent(ev, leagueName, slug, market) {
   const home = comp.competitors.find((c) => c.homeAway === 'home');
   const away = comp.competitors.find((c) => c.homeAway === 'away');
   if (!home || !away) return null;
+  if (/^tbd\b/i.test(home.team.displayName) || /^tbd\b/i.test(away.team.displayName)) return null;
   const state = (comp.status && comp.status.type && comp.status.type.state) || 'pre';
   const status = state === 'in' ? 'LIVE' : state === 'post' ? 'COMPLETED' : 'UPCOMING';
   const dk = dkOdds(comp);
